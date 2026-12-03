@@ -1,70 +1,48 @@
-# Getting Started with Create React App
+# dev-mehedi — portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio of **Mehedi Hasan**, full-stack developer (React · Laravel).
+Dark "midnight navy" design built with **Vite + React + Tailwind CSS v4** and **Motion** for animation.
 
-## Available Scripts
+## Run it
 
-In the project directory, you can run:
+Requires Node 18+ (`.nvmrc` pins 22).
 
-### `npm start`
+```bash
+nvm use
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # production build in dist/
+npm run preview  # serve the build locally
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Contact form
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The form sends through [Web3Forms](https://web3forms.com) (free). Get an access key, then:
 
-### `npm test`
+```bash
+cp .env.example .env
+# set VITE_WEB3FORMS_KEY=your-key
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Without a key the form is replaced by Email / WhatsApp buttons, so nothing breaks.
+On Vercel/Netlify add `VITE_WEB3FORMS_KEY` as an environment variable.
 
-### `npm run build`
+## Editing content
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Everything you see lives in `src/data/`:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| File | What it holds |
+| --- | --- |
+| `profile.js` | name, roles, pitch, about text, years, contact details, social links |
+| `experience.js` | companies (timeline) and freelance marketplaces |
+| `skills.js` | skill groups and icons |
+| `projects.js` | projects — add one by copying an entry, give it a unique `slug`, put a WebP screenshot in `src/assets/projects/` |
+| `testimonials.js` | client reviews |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Mark up to ~6 projects `featured: true` to show them on the home page.
+Your photo is `src/assets/profile.webp`; the CV is `public/cv.pdf`.
 
-### `npm run eject`
+## Deploy
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Any static host works. `vercel.json` rewrites all routes to `index.html` so
+`/projects/:slug` links work on refresh.

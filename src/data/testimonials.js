@@ -1,0 +1,66 @@
+// Client reviews from Fiverr (text kept exactly as written by the clients).
+export const testimonials = [
+  {
+    name: 'buudga',
+    image: 'buudga.webp',
+    country: 'Australia',
+    flag: 'australia.webp',
+    text: 'The Freelancer is a very competent and professional web developer. He listened to my instructions and was very easy to deal with during the project. I would have no hesitation, in recommending him to others and will certainly be using him again myself.',
+  },
+  {
+    name: 'nessa2shoes',
+    image: 'nessa2shoes.webp',
+    country: 'Australia',
+    flag: 'australia.webp',
+    text: 'Very friendly and knowledgeable seller. Highly professional. Would recommend to anyone needing web design work done.',
+  },
+  {
+    name: 'connorsml',
+    image: 'connorsml.webp',
+    country: 'Ireland',
+    flag: 'ireland.webp',
+    text: 'I needed a simple 1 page website design and the seller delivered. On time, and at a reasonable price. Great work.',
+  },
+  {
+    name: 'vidyakafle',
+    image: 'vidyakafle.webp',
+    country: 'Nepal',
+    flag: 'nepal.webp',
+    text: 'I just discovered them to be pleasently surprised, finding a silk cocoon, with a GEM inside. Nice work my friend...',
+  },
+  {
+    name: 'photovideogta',
+    image: null,
+    country: 'Canada',
+    flag: 'canada.webp',
+    text: 'Awesome customer service and quality of work. Thank you!',
+  },
+  {
+    name: 'hasannavid',
+    image: null,
+    country: 'Australia',
+    flag: 'australia.webp',
+    text: 'Honest, hard worker and skilful. I am happy with his work.',
+  },
+  {
+    name: 'gonzadapok',
+    image: 'gonzadapok.webp',
+    country: 'Argentina',
+    flag: 'argentina.webp',
+    text: 'Honest, hard worker and skilful. I am happy with his work.',
+  },
+  {
+    name: 'shahnur_50',
+    image: 'shahnur_50.webp',
+    country: 'Bangladesh',
+    flag: 'bd.webp',
+    text: 'highly recommended...good developer',
+  },
+  {
+    name: 'jakeyiii',
+    image: 'jakeyiii.webp',
+    country: 'United Kingdom',
+    flag: 'uk.webp',
+    text: 'Got there finally',
+  },
+];
